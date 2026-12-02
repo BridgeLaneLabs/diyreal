@@ -1,8 +1,8 @@
-# Project Template
+# DIY REAL
 
 One or two plain sentences: what it is and who it's for.
 
-**Production:** https://project-template.bridgelanelabs.com · **UAT:** https://uat-project-template.bridgelanelabs.com (login required)
+**Production:** https://diyreal.bridgelanelabs.com · **UAT:** https://uat-diyreal.bridgelanelabs.com (login required)
 
 ## Run it locally
 
@@ -12,7 +12,7 @@ Needs only [Docker Desktop](https://www.docker.com/products/docker-desktop/).
 docker compose up --build -d
 ```
 
-Open **http://localhost:8199**. Health check: `/health` → `{"status":"ok"}`. Stop: `docker compose down`.
+Open **http://localhost:8104**. Health check: `/health` → `{"status":"ok"}`. Stop: `docker compose down`.
 
 In VS Code, everything is under **Ctrl+Shift+P → Tasks: Run Task** (Local, Review, Ship, UAT, Prod).
 

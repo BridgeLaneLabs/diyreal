@@ -1,4 +1,4 @@
-"""Project Template: serves the site/ folder plus a /health check."""
+"""DIY REAL: serves the site/ folder plus a /health check."""
 from pathlib import Path
 
 from fastapi import FastAPI
@@ -6,7 +6,7 @@ from fastapi.staticfiles import StaticFiles
 
 SITE_DIR = Path(__file__).resolve().parent.parent / "site"
 
-app = FastAPI(title="Project Template", docs_url=None, redoc_url=None, openapi_url=None)
+app = FastAPI(title="DIY REAL", docs_url=None, redoc_url=None, openapi_url=None)
 
 
 @app.get("/health")
