@@ -1,4 +1,4 @@
-# Handoff: Project Template
+# Handoff: DIY REAL
 
 Where things stand, for whoever picks this up next (Derek, Claude in chat, or Claude Code).
 Update it at the end of every working session. Newest notes at the top of each section.
@@ -9,7 +9,7 @@ Update it at the end of every working session. Newest notes at the top of each s
 |---|---|
 | Local run | |
 | GitHub repo + CI | |
-| UAT (`uat-project-template.bridgelanelabs.com`) | Tunnel: · Access login: · On test server: |
+| UAT (`uat-diyreal.bridgelanelabs.com`) | Tunnel: · Access login: · On test server: |
 | Production | Tunnel: · Route: · On prod server: |
 | Alerts | |
 
