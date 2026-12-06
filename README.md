@@ -4,6 +4,16 @@ One or two plain sentences: what it is and who it's for.
 
 **Production:** https://diyreal.bridgelanelabs.com · **UAT:** https://uat-diyreal.bridgelanelabs.com (login required)
 
+## Status
+
+**Status: scaffold only.** The template setup is done (names and port filled in), but nothing product-specific exists yet.
+
+**What works today**
+- The template scaffold: FastAPI serving `site/` and `/health`, Docker, CI, tests.
+
+**Planned**
+- DIY REAL itself. Describe it here, not in the sentences above, until the code does it.
+
 ## Run it locally
 
 Needs only [Docker Desktop](https://www.docker.com/products/docker-desktop/).
