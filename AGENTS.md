@@ -26,4 +26,4 @@ Read `README.md` for what it is, `docs/WORKFLOW.md` for how every Bridge Lane La
 - Servers have no open web ports; traffic comes through this project's own Cloudflare Tunnel.
 - Pin versions (images, actions, packages). No `latest`.
 - Production gets only images that passed UAT, via **Promote to production**. Never rebuild for prod.
-- Brand: the product has its own look. Bridge Lane Labs appears only as the small footer credit.
+- Look: the Bridge Lane Labs green screen ([handbook `brand/README.md`](https://github.com/BridgeLaneLabs/handbook/blob/main/brand/README.md)). `site/bll-theme.css` is an exact copy of the handbook's `brand/theme.css`: never edit the copy, change the master and copy it here. No gold, no red.
