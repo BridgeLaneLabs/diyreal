@@ -25,3 +25,9 @@ def test_home_page_loads():
 
 def test_unknown_page_is_404():
     assert client.get("/no-such-page-here").status_code == 404
+
+
+def test_green_screen_theme_is_loaded_and_served():
+    # The shared Bridge Lane Labs look: site/bll-theme.css is a copy of the handbook's brand/theme.css.
+    assert "/bll-theme.css" in client.get("/").text
+    assert "--bll-phosphor" in client.get("/bll-theme.css").text
